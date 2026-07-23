@@ -42,7 +42,7 @@ It enables farmers to schedule harvesting, book trucks to deliver harvested padd
 Follow these instructions to set up and run the project locally using XAMPP.
 
 ### Prerequisites
-* [XAMPP](https://www.apachefriends.org/index.html) (PHP 8.x + MySQL + Apache)
+* [XAMPP](https://www.apachefriends.org/index.html) 
 * Modern Web Browser (Chrome, Firefox, Edge)
 
 ---
